@@ -1,0 +1,1 @@
+export const contractAddress = "0xf31B8514B97c4d2D25FFd1fc585c2795f25b453C";
